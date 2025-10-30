@@ -1,0 +1,21 @@
+{
+  "name": "જય નાગનેશ્વરી કાર્ટિંગ",
+  "short_name": "JN કાર્ટિંગ",
+  "description": "કપાસી અને માટી સપ્લાયર - કાર્ટિંગ મેનેજમેન્ટ સિસ્ટમ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ea580c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "gu",
+  "dir": "ltr"
+}
